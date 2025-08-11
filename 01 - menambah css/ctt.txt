@@ -1,0 +1,5 @@
+MENAMBAH CSS
+- terdaoat 3 cara
+- cara internal, css disimpan di file yang sama dengan html menggunakan tag style
+- cara external, css disimpan di file yang berbeda dengan html menggunakan tag link
+- cara inline, disimoan di atttributes style pada tag di html
