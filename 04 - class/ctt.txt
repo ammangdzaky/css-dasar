@@ -1,0 +1,7 @@
+CLASS
+- kadang ada kasus kita ingin menambahkan style css ke beberapa element tag yang jenisnya berbeda
+- jika kita harus buat aturan nya per tag, maka akan menyulitkan ketika banyak sekali
+- di html, semua tag bisa memiliki attribute class, dan di css, kita bisa menambahkan atut=ran ke class dengan menggunakan awalan .
+
+MULTIPLE CLASS
+- nilai dari attribute class bisa menggunakan beberapa nilai, caranya kita bisa tambahkan pemisah menggunakan spasi
