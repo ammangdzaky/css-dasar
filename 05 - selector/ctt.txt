@@ -1,0 +1,14 @@
+SELECTOR
+- sebelumnya kita sudah tahu cara memilih element yang akan ditambahkan aturan di css menggunakan tag, #id, atau .class
+- memilih element di css dinamakan selector
+
+SIMPLE SELECTOR
+- simple selector adalah selector untuk memilih element berdasarkan nama(tag), #id, atau .class
+- jika kita ingin menambahkan selector untuk beberapa element, kita bisa gunakan (,) sebagai pemisah
+- type selector     -> seleksi berdasarkan tag
+- id selector       -> seleksi berdasarkan id
+- class selector    -> seleksi berdasarkan class
+
+SELECTOR LIST
+- selector list melakukan seleksi beberapa element sekaligus, menggunakan pemisah koma
+
