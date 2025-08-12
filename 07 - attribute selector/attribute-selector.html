@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        #contoh-satu a[target] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-dua a[target="_blank"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-tiga a[title~="belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-empat a[title |= "belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-lima a[title ^= "belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-enam a[title $= "belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-tujuh a[title *= "belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-tanpatag [title *= "belajar"] {
+            color: red;
+            text-transform: uppercase;
+        }
+
+        #contoh-tanpatag .link[href *= "test"] {
+            color: greenyellow;
+        }
+        
+    </style>
+
+</head>
+<body>
+    <h1>Attribute Selector</h1>
+
+    <div id="contoh-satu">
+        <h3>contoh 1</h3>
+        <a href="" target="_blank">contoh 1</a>
+        <a href="" target="_blank">contoh 2</a>
+        <a href="">contoh 3</a>
+        <a href="" target="_self">contoh 4</a>
+    </div>
+    
+    <hr>
+    
+    <div id="contoh-dua">
+        <h3>contoh 2</h3>
+        <a href="" target="_blank">contoh 1</a>
+        <a href="" target="_blank">contoh 2</a>
+        <a href="">contoh 3</a>
+        <a href="" target="_self">contoh 4</a>
+    </div>
+    
+    <hr>
+    
+    <div id="contoh-tiga">
+        <h3>contoh 3</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajarmakan">contoh 2</a>
+        <a href="" title="makan">contoh 3</a>
+        <a href="" >contoh 4</a>
+    </div>
+
+    <hr>
+    
+    <div id="contoh-empat">
+        <h3>contoh 4</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajar-makan">contoh 2</a>
+        <a href="" title="belajar-makan coto">contoh 3</a>
+        <a href="" title="belajar">contoh 4</a>
+    </div>
+
+    <hr>
+    
+    <div id="contoh-lima">
+        <h3>contoh 5</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajarmakan">contoh 2</a>
+        <a href="" title="belajar">contoh 3</a>
+        <a href="" title="makan belajar">contoh 4</a>
+    </div>
+
+    <hr>
+    
+    <div id="contoh-enam">
+        <h3>contoh enam</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajarmakan">contoh 2</a>
+        <a href="" title="belajar">contoh 3</a>
+        <a href="" title="makan belajar">contoh 4</a>
+    </div>
+
+    <hr>
+    
+    <div id="contoh-tujuh">
+        <h3>contoh tujuh</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajarmakan">contoh 2</a>
+        <a href="" title="belajar">contoh 3</a>
+        <a href="" title="makan belajar">contoh 4</a>
+        <a href="" title="makanbelajarmakan">contoh 4</a>
+    </div>
+
+    <hr>
+    
+    <div id="contoh-tanpatag">
+        <h3>contoh tanpa tag</h3>
+        <a href="" title="belajar makan">contoh 1</a>
+        <a href="" title="belajarmakan">contoh 2</a>
+        <a href="" title="belajar">contoh 3</a>
+        <a href="" title="makan belajar">contoh 4</a>
+        <a href="" title="makanbelajarmakan">contoh 4</a>
+        <a href="test" class="link">satu</a>
+        <a href="testing" class="link">dua</a>
+        <a href="" class="link">tiga</a>
+    </div>
+
+</body>
+</html>

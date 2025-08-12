@@ -1,0 +1,14 @@
+ATTRIBUTE SELECTOR
+- css mendukung selector menggunakan attribute yang terdapat di tag html
+
+- a[value] {}      -> artinya memilih semua element a yang memiliki attribute "value"
+- a[value="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan value x
+- a[value~="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan valuenya ada kata "x"
+- a[value|="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan valuenya hanya kata "x" atau "x" yang diikuti -
+- a[value^="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan valuenya diawali kata "x" 
+- a[value$="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan valuenya diakhiri kata "x" 
+- a[value*="x"] {}      -> artinya memilih semua element a yang memiliki attribute "value" dengan valuenya mengandung "x"
+
+ATTRIBUTE SELECTOR TANPA tag
+- saat menggunakan attribute selector, nama tag sebenarnya tidak wajib, jadi kita bisa langsung menggunakan attirbute selector
+- attribute selector juga bisa digunakan pada class atau id
