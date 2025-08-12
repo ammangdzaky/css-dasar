@@ -1,0 +1,7 @@
+COMBINATOR SELECTOR
+- combinator adalah sesuatu yang menjelaskan relasi antar selector
+- terdapat 4 selector untuk combinator
+- descendant selector (space)       -> untuk memilih semua element anak dari element yang dipilih
+- child selector (>)                -> untuk memilih child/anak langsung dari element yang dipilih
+- adjacent sibling selector (+)     -> untuk memilih satu element setelah element yang dipilih (satu saudaranya)
+- general sibling selector (~)      -> untuk memilih semua element setelah element yang dipilih (semua saudaranya)
