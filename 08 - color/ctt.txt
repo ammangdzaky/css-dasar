@@ -1,0 +1,5 @@
+COLOR
+- css merupakan rule di css untuk mengubah warna, biasa digunakan pada teks
+- selain menggunakan color name, css juga mendukung color menggunakan format hex, rgb, dan hsl
+- dok : https://developer.mozilla.org/docs/Web/CSS/color
+- daftar warna yg didukung oleh : https://htmlcolorcodes.com/color-names/
