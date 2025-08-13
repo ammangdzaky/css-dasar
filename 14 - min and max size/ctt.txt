@@ -1,0 +1,10 @@
+MIN AND MAX SIZE
+- saat menambahkan size pada element, kadang kita ingin menentukan minimal dan maximal dari size element, hal ini untuk menjaga element tidak terllau kecil/besar
+
+MIN SIZE
+- min-height untuk minimal tinggi : https://developer.mozilla.org/docs/Web/CSS/min-height
+- min-width untuk minimal lebar : https://developer.mozilla.org/docs/Web/CSS/min-width
+
+MAX SIZE
+- max-height untuk maximal tinggi : https://developer.mozilla.org/docs/Web/CSS/max-height
+- max-width untuk maximal lebar : https://developer.mozilla.org/docs/Web/CSS/max-width
