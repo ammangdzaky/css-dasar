@@ -1,0 +1,15 @@
+FONT
+- saat membuat tulisan, biasanya web browser akan menggunakan default fontnya, setiap web browser memiliki default fontnnya masing-masing
+- saat membuat web, baiknya kita menggunakan font yang sama sehingga tampilan web kita konsisten
+- kita bisa mengatur font di halaamn html menggunakan css dengan property font
+- https://developer.mozilla.org/en-US/docs/Web/CSS/font
+
+FONT FAMILY
+- menggunaka font family tergantung dari os kita, jika font tidak ada di os kita, maka hasilnya tidak akan sesuai dengan harapan
+- lebih baik kita menggunakan generic font family yg sudah menjadi standar untuk CSS (artinya font yang didukung oleh CSS)
+- kita bisa lihat daftar generic font di : https://www.w3.org/TR/css-fonts-3/#generic-fonts-families
+
+GOOGLE FONT
+- salah satu penyedia font gratis yang bisa kita gunakan adalah google font
+- kita bisa mencati font di google font, lalu menggunakan css untuk menambahkan font yang kita mau di halaman web yg kita mau
+- https://fonts.google.com/
