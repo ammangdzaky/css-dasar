@@ -1,0 +1,6 @@
+BACKGROUND
+- kita bisa mengubah background dari tiap element di html
+- https://developer.mozilla.org/en-US/docs/Web/CSS/background
+
+background-color
+- mengubah background element menjadi color
