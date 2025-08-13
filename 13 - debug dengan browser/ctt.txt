@@ -1,0 +1,4 @@
+DEBUG DENGAN browser
+- salah satu cara saat kita ingin melihat box model pada halaman html yaitu dengan menggunakan web browser
+- tiap web browser biasanya ada fitur untuk melihat detail dari informasi halaman html yang sedang dibuka
+- contohnya di google schrome, kita bisa klik kanan element yang ingin kita lihat, lalu pilih inspect element
