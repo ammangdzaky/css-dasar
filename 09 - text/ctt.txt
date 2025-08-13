@@ -1,0 +1,30 @@
+TEXT ALLIGNMENT (text-align)
+- left untuk rata kiri
+- right untuk rata kanan
+- center untuk rata tengah
+- justify untuk rata kiri dan kanan
+
+TEXT DECORATION (text-decoration)
+- digunakan untuk menambah garis dekorasi ke text
+- dok : https://developer.mozilla.org/en-US/Web/CSS/text-decoration
+
+TEXT TRANSFORMATION (text-transform)
+- digunakan untuk mengubag upper case dan lower case untuk text
+- dok : https://developer.mozilla.org/en-US/Web/CSS/text-transform
+
+TEXT SPACING
+- digunakan untuk mengatur jarak dalam text
+- text-indent   -> mengatur jarak di awal text      : https://developer.mozilla.org/en-US/docs/Web/CSS/text-indent
+- letter-spacing   -> mengatur jarak antar huruf      : https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing
+- line-height   -> mengatur jarak antar huruf      : https://developer.mozilla.org/en-US/docs/Web/CSS/line-height
+- word-spacing   -> mengatur jarak antar kata      : https://developer.mozilla.org/en-US/docs/Web/CSS/word-spacing
+- white-space   -> mengatur bagaimana whitespace ditampilkan      : https://developer.mozilla.org/en-US/docs/Web/CSS/white-space
+
+TEXT SHADOW
+- digunakan untuk menambahkan efek bayangan pada text
+- dok   : https://developer.mozilla.org/en-US/docs/Web/CSS/text-shadow
+
+REFERENSI
+- untuk melihat detail tentang text, kita bisa lihat referensi di halaman:
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_text
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_text_decoration
