@@ -1,0 +1,28 @@
+BOX MODEL
+- saat menggunakan css, terdapat konsep bernama box model
+- biasanya digunakan ketika ingin mengatur tata letak / layout pada element
+- setiap element di html, memiliki box yang terdiri dari content, padding, border, dan margin
+
+GAMBARAN BOX MODEL (liat ppt)
+- content adalah isi element
+- padding adalah area tranparant antara content dan border
+- border adalah kotak yang mengelilingi content
+- margin adalah arena transparant paling luar setelah border
+
+SIZE
+- saat kita membuat element html, kita tahu bahwa beberapa element ditampilkan di dalam block, dan beberapa element ditampilkan dalam inline
+- dengan menggunakan css, kita bisa mengubah ukuran dari tiap element menggunakan height dan width
+- https://developer.mozilla.org/en-US/docs/Web/CSS/height
+- https://developer.mozilla.org/en-US/docs/Web/CSS/width
+
+PADDING
+- mengatur padding menggunakan property padding
+- urutan parameter padding : top, right, bottom, left
+- https://developer.mozilla.org/en-US/docs/Web/CSS/padding
+
+MARGIN
+- mengatur margin menggunakan property margin
+- urutan parameter margin : top, right, bottom, left
+- https://developer.mozilla.org/en-US/docs/Web/CSS/margin
+
+
