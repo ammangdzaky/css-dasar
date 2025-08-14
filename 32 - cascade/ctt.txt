@@ -1,0 +1,34 @@
+CASCADE
+- Saat kita menggunakan CSS, kita harus tahu konsep bernama Cascade
+- Cascade adalah logika bagaimana web browser mengumpulkan property CSS dari berbagai sumber sebelum diterapkan ke element yang dipilih
+- Web browser akan mengambil sumber property CSS dari tiga sumber, yaitu User Agent, Author dan User
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Cascade 
+
+USER AGENT
+- User Agent atau browser, biasanya memiliki nilai awal untuk stylesheet
+- Tiap User Agent biasanya berbeda, oleh karena itu saat membuat CSS kita harus hati-hati dengan nilai awal User Agent, karena bisa berbeda untuk tiap browser
+- Salah satu contoh yang banyak dilakukan oleh programmer web adalah, melakukan reset ke nilai kosong
+- Contohnya melakukan reset seperti ini : https://github.com/necolas/normalize.css/blob/master/normalize.css 
+
+AUTHOR STYLESHEET
+- Saat membuat web, kadang biasanya kita tidak langsung membuat file CSS, biasanya kita akan menggunakan stylesheet buatan orang lain, contoh yang populer adalah Bootstrap atau TailwindCSS
+- https://getbootstrap.com/
+- https://tailwindcss.com/ 
+- Biasanya User akan melakukan import atau link untuk Author Stylesheet
+
+USER STYLESHEET
+- User stylesheet adalah yang kita buat sendiri, biasanya dibuat untuk mengubah stylesheet yang sudah digunakan baik itu dari User Agent atau Author
+
+CASCADE ORDER
+- Saat kita menggunakan sumber-sumber tadi untuk membuat CSS, Web Browser akan menggabungkan semua property CSS untuk element menggunakan urutan sebagai berikut
+User Agent Stylesheet
+Author Stylesheet
+User Stylesheet
+- misal jika user agent diubah oleh author, maka yang menang yg author
+- Jika ternyata kita membuat aturan yang sama di CSS, maka urutan posisi yang paling akhir yang akan digunakan
+
+!important
+Saat kita membuat aturan CSS, semua aturan akan mendapatkan prioritas normal
+Jika kita ingin membuat sebuah aturan menjadi sangat penting, sehingga tidak boleh digantikan setelahnya oleh aturan lain, maka kita bisa menambahkan !important pada aturan tersebut
+https://developer.mozilla.org/en-US/docs/Web/CSS/important 
+

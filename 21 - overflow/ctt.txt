@@ -1,0 +1,4 @@
+OVERFLOW
+- adalah kejadian dimana konten text melebihi ukuran dari box element
+- kita bisa menentukan bagaimana cara menampilkan ketika terjadi overflow menggunakan property overflow
+- https://developer.mozilla.org/en-US/docs/Web/CSS/overflow

@@ -1,0 +1,4 @@
+PSEUDO-CLASSES SELECTOR
+- pseudo-classes  selector adalah kata lunci yang ditambahkan ke selector yang merepresentasikan state / keadaan tertentu dari element yang diseleksi
+- untuk menambahkan pseudo-classes, kita bisa gunakan :
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes

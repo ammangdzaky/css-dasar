@@ -1,0 +1,5 @@
+CONTENT
+- content adalah property yang bisa digunakan untuk mengubah isi dari element
+- https://developer.mozilla.org/en-US/docs/Web/CSS/content
+- untuk mengganti isi element menggunakan property content, kita hanya bisa menggunakan content image, sedangkan text, bisa dilakukan di pseudo-elements
+- https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_pseudo-elements

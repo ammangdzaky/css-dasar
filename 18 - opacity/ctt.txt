@@ -1,0 +1,3 @@
+OPACITY
+- perlu diperhatikan, saat menggunakan opacity, semua element itu baik background dan content, akan berubah menjadi transparant
+- https://developer.mozilla.org/en-US/docs/Web/CSS/opacity

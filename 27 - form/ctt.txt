@@ -1,0 +1,4 @@
+FORM
+- saat kita membuat form, element input yang kita buat, semua bisa diatur menggunakan box model di css
+- selain itu, khusus form, terdapat psudo-classes yang dikhususkan input form:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes#input_pseudo-classes

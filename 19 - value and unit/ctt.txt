@@ -1,0 +1,10 @@
+VALUE AND UNIT
+- saat kita menggunakan css, kita sering sekali menggunakan berbagai jenis value, dari mulai number, text, color name, rgb, image, dan lain lain
+- sedangkan unit adalah satuannya, seperti px, dll
+- semua standarisasi dari css value dan unit sudah ditetapkan di spesifikasi berikut : 
+- https://drafts.csswg.org/css-values/
+
+LENGTH
+- salah satu value yang prnting kita mengerti yaitu value LENGTH
+- sebelumnya kita sering menggunakanpx untuk pixel, selain px masih banya type yang bisa kita gunakan
+- https://developer.mozilla.org/en-US/docs/Web/CSS/length

@@ -1,0 +1,13 @@
+TABLE
+- saat kita membuat element table di html, kita akan banyak menggunakan box model
+- untuk mengatur ukuran table, menggunakan property width dan height
+
+TABLE BORDER
+- jika ingin mengatur norder pada table, kita bisa mengguanakn norder pada table, tr, th, td, dll
+- https://developer.mozilla.org/en-US/docs/Web/CSS/border
+- saat menggunakan border, kadang tiap kolom ada jarak, jika kita ingin menghilangkan jaraknya, kitsa bisa menggunakan border-collapse
+- https://developer.mozilla.org/en-US/docs/Web/CSS/border-collapse
+- atau kita juga bisa tambahkan padding pada bagian table
+
+TABLE ALIGNMENT
+- untuk mngatur posisi text pada table, kita bisa menggunakan property text-align atau writing-mode

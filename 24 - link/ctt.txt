@@ -1,0 +1,2 @@
+LINK
+- link memiliki banya sekali pseudo-classes yang bisa kita gunakan untuk mengubah tampiulan link pada state tertentu

@@ -1,0 +1,4 @@
+PSEUDO-ELEMENTS SELECTOR
+- pseudo-elements selector adalah kata kunci untuk menambahkan selector ke bagian tertentu dari element yang terseleksi
+- saat memilih pesudo-elements, kita harus gunakan pemisah tanda ::
+- https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-elements

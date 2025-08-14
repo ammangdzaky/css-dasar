@@ -1,0 +1,4 @@
+OUTLINE
+- outline mirio seperti border, lokasin- vya berada setelah border
+- yang membedakan dari border, outline tidak mengambil area di box, sehingga tidak mengganggu ukuran layout / tata letak
+- https://developer.mozilla.org/en-US/docs/Web/CSS/outline

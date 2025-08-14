@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+        .konten {
+            content: url('https://i1.sndcdn.com/artworks-fzEN0U7Yu67X5fe1-DgdkAA-t500x500.jpg'); 
+        } */
+
+        .konten::before {
+            content: "before ";
+        }
+
+        .konten::after {
+            content: " after";
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Content</h1>
+    <p class="konten">Ini adakah konten</p>
+</body>
+</html>

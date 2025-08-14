@@ -1,0 +1,9 @@
+BACKGROUND IMAGE
+- selain menggunakan color, kita bisa menggunakan image sebagai background
+- https://developer.mozilla.org/en-US/docs/Web/CSS/background-image
+
+GRADIENT
+- saat menggunakan background-image, selain menggunakan gambar, kita juga bisa menggunakan warna GRADIENT
+- terdapat banyak jebnis warna gradient yang didukung CSS
+- https://developer.mozilla.org/en-US/Web/CSS/gradient
+- untuk mecoba warna gradient bisa menggunakan : https://cssgradient.io/

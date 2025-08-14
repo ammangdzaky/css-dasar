@@ -1,0 +1,10 @@
+LIST
+- saat membuat daftar, kita sering menggunakan element list
+- css memiliki beberapa property yang bisa digunakan untuk mengubah list
+
+CSS LIST
+- list-style-tipe   -> mengubah jenis list yang ditampilkan tiap item
+- list-style-image  -> mengubah item list dalam bentuk gambar
+- list-style-position   -> mengubabah posisi item dalam list
+- atau bisa menggunakan shortcut list-style
+https://developer.mozilla.org/en-US/docs/Web/CSS/list-style

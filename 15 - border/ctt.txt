@@ -1,0 +1,9 @@
+BORDER
+- dalam box model, terdapat bagian border
+- https://developer.mozilla.org/docs/Web/CSS/border
+- kadang kita ingin mengubah border tetapi di suatu sisi saja, bisa menggunakan property border-top, border-right, dst
+
+BORDER RADIUS
+- border radius untuk mengubah putaran dari ujung border
+- secara otomatis isi padding pun akan mengikuti putaran dari border
+- kita bisa menggunakan property border-radius

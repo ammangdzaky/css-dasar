@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .gambar1, .gambar2, .gambar3, .gambar4 {
+            width: 200px;
+            height: 200px;
+            margin: 20px;
+            border: 2px solid black;
+            background-image: url('https://i1.sndcdn.com/artworks-fzEN0U7Yu67X5fe1-DgdkAA-t500x500.jpg');
+            background-size: cover;
+        }
+
+        .gambar1:hover, .gambar2:hover, .gambar3:hover, .gambar4:hover {
+            filter: none;
+        }
+
+        .gambar1 {
+            filter: blur(2px);
+        }
+
+        .gambar2 {
+            filter: grayscale(100%);
+        }
+
+        .gambar3 {
+            filter: brightness(1.5);
+        }
+
+        .gambar4 {
+            filter:contrast(.5)
+        }
+    </style>
+</head>
+<body>
+    <h1>Filter</h1>
+
+    <div class="gambar1"></div>
+    <div class="gambar2"></div>
+    <div class="gambar3"></div>
+    <div class="gambar4"></div>
+</body>
+</html>

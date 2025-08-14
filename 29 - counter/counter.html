@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            counter-set: judul 0;
+            counter-set: sunjudul 0;
+        }
+        h3::before {
+            content: counter(judul) ". ";
+        }
+        h4::before {
+            content: counter(judul) "." counter(subjudul) ". ";
+        }
+        h3 {
+            counter-increment: judul 1;
+            counter-reset: subjudul 0;
+        }
+        h4 {
+            counter-increment: subjudul 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Counter</h1>
+    <h3>Judul</h3>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h3>Judul</h3>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h3>Judul</h3>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+    <h4>Sub Judul</h4>
+</body>
+</html>
